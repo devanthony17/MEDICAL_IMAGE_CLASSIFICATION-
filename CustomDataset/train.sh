@@ -1,4 +1,3 @@
-#!/bin/bash
 set -x
 GPUS=$1
 

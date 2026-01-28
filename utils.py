@@ -1,8 +1,3 @@
-
-"""
-Misc functions, including distributed helpers.
-Mostly copy-paste from torchvision references.
-"""
 import io
 import os
 import time

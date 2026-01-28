@@ -1,12 +1,5 @@
 # Usage
 
-First, clone the repository:
-```
-git clone https://github.com/Omid-Nejati/MedViT
-```
-Then, install required packages.
-
-```
 pip install -r requirements.txt
 ```
 ## Data preparation
